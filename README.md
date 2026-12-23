@@ -27,7 +27,7 @@ An iPhone app that identifies a Pokémon card from a photo and shows its market 
 ## Also working on
 
 - **Heardex** (co-founder): a pre-launch social listening product. Next.js, PostgreSQL and Gemini.
-- **Stock trading agent** (private): researches stocks overnight in Python, then places simulated trades in one AI session a day. Designed by two industry mentors; I was the primary implementer.
+- **[Stock trading agent](https://github.com/aniket-aniket/stock-trading-agent)**: researches stocks overnight in Python, then places simulated trades in one AI session a day. Designed by two industry mentors; I was the primary implementer.
 
 ## Get in touch
 
