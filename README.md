@@ -14,5 +14,4 @@ Finishing an M.S. in Computer Science at Cal State Long Beach, January 2027.
 
 <br>
 
-Co-founder of **Heardex**, a social listening product in pre-launch.<br>
-Find me on [LinkedIn](https://www.linkedin.com/in/fnu-aniket-262511201/).
+Co-founder of **Heardex**, a social listening product in pre-launch.
